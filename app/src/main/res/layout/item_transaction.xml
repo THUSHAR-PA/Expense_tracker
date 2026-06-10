@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:orientation="vertical"
+
+    android:padding="16dp"
+
+    android:layout_marginBottom="10dp"
+
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/txtMerchant"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="SWIGGY"
+
+        android:textSize="18sp"
+
+        android:textStyle="bold"
+
+        android:textColor="#000000"/>
+
+    <TextView
+        android:id="@+id/txtAmount"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="-₹491"
+
+        android:textSize="18sp"
+
+        android:textStyle="bold"
+
+        android:layout_marginTop="6dp"/>
+
+    <TextView
+        android:id="@+id/txtType"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="EXPENSE"
+
+        android:textSize="14sp"
+
+        android:textColor="#777777"
+
+        android:layout_marginTop="4dp"/>
+    <TextView
+        android:id="@+id/txtBank"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="HDFC"
+
+        android:textSize="13sp"
+
+        android:textColor="#555555"
+
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/txtDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="08 Jun 2026 10:30 PM"
+        android:textSize="12sp"
+        android:textColor="#777777"/>
+</LinearLayout>
